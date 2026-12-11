@@ -12,6 +12,10 @@ Landing page for **PrepLib** (pronounced "pre-live") — a virtual study library
 
 ![PrepLib landing](screenshot.png)
 
+![Live study rooms](live-rooms.png)
+
+![Pricing](pricing.png)
+
 ## Live demo
 
 https://muse.ai/s/preplib-landing-preview-exp6xbxk6xspubu/8z9NgEVyx79QUGJuPOXUbRoBbcy3oOsJBP7nlpoSDAo
